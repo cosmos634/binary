@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uz"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b12"><meta name="description" content="Matnni ikkilik sanoq sistemasiga aylantiring va binary kodni qayta matnga dekodlang.">
+<title>Binary — Matn va ikkilik kod konvertori</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<main class="app-shell">
+<header class="topbar"><a class="brand" href="#" aria-label="Binary bosh sahifa"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span>binary<span class="brand-dot">.</span></span></a><span class="top-label"><span class="status-dot"></span> TEXT CONVERTER</span></header>
+<section class="hero"><div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE. FAST. PRIVATE.</div><h1>Matnni <span>binary</span>ga<br class="desktop-break"> aylantiring.</h1><p class="hero-copy">Oddiy matnni ikkilik kodga o‘tkazing yoki binary kodni bir zumda qayta matnga aylantiring.</p></section>
+<section class="converter-card" aria-label="Matn va binary konvertori">
+<div class="card-topline"><div class="mode-switch" role="tablist" aria-label="Konvertatsiya rejimi">
+<button class="mode-button active" id="encodeTab" role="tab" aria-selected="true" aria-controls="inputPanel" data-mode="encode"><span class="tab-icon">T</span> Matn → Binary</button>
+<button class="mode-button" id="decodeTab" role="tab" aria-selected="false" aria-controls="inputPanel" data-mode="decode"><span class="tab-icon binary-icon">01</span> Binary → Matn</button></div><span class="encoding-label"><span class="tiny-lock">⌁</span> UTF-8</span></div>
+<div class="workspace"><div class="panel input-panel" id="inputPanel"><div class="panel-heading"><label for="sourceInput" id="inputLabel">KIRITILADIGAN MATN</label><span class="panel-hint" id="inputHint">Matn yoki so‘zingizni yozing</span></div>
+<textarea id="sourceInput" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Bu yerga matn yozing..." aria-describedby="inputHint"></textarea>
+<div class="input-footer"><span id="charCount">0 ta belgi</span><button class="text-button" id="clearButton" type="button">Tozalash <span aria-hidden="true">×</span></button></div></div>
+<div class="transform-indicator" aria-hidden="true"><span>↓</span></div>
+<div class="panel output-panel"><div class="panel-heading"><span class="output-title" id="outputLabel">BINARY NATIJA</span><span class="live-badge"><span></span> LIVE</span></div>
+<div class="output-box" id="outputBox" aria-live="polite" aria-label="Konvertatsiya natijasi"><div class="empty-state" id="emptyState"><span class="empty-symbol">010<span>1</span>01</span><span>Natija shu yerda ko‘rinadi</span></div><pre id="outputText" hidden></pre></div>
+<div class="output-footer"><span id="outputMeta">Har bir belgi — alohida qatorda</span><button class="copy-button" id="copyButton" type="button" disabled><span class="copy-icon">▢</span> Nusxalash</button></div></div></div>
+<div class="card-bottom"><span class="sparkle">✦</span> Ma’lumotlaringiz faqat brauzeringizda qayta ishlanadi.</div></section>
+<footer class="footer"><span>© <span id="year"></span> BINARY</span><span>Built for curious minds <span class="footer-heart">✳</span></span></footer>
+</main><div class="toast" id="toast" role="status" aria-live="polite"></div></body></html>
